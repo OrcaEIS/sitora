@@ -3,11 +3,39 @@
 Strategic Intent → Operational Reality Alignment.
 
 SITORA is the open-core alignment framework behind
-[OrcaEIS](https://orcaeis.com), which provides Continuous Enterprise Alignment
-Infrastructure for the AI-operated enterprise. SITORA defines how to represent
-and evaluate whether an
-organization's operational reality remains aligned with its strategic intent,
+[OrcaEIS](https://orcaeis.com), an **Enterprise Infrastructure Solutions for AI+**
+company. SITORA defines how to represent and evaluate whether an
+organization's Operational Reality remains aligned with its Strategic Intent,
 using attributable evidence and deterministic checks.
+
+## OrcaEIS: enterprise infrastructure for AI+
+
+OrcaEIS is developing an independent, complementary fourth layer of enterprise
+infrastructure for intelligent enterprise environments, designed to operate
+across existing compute, data, and operational systems. AI+ encompasses human
+and artificial intelligence, AI agents, automation, synthetic intelligence,
+enterprise applications, and connected technologies. The architectural
+objective is to enable enterprises to retain sovereignty, establish verifiable
+trust, and maintain operational integrity as intelligence evolves.
+
+The proposed OrcaEIS Core (AEIS + SITORA) is designed to be independent of
+individual AI models, enterprise platforms, and technology providers; to
+leverage customer-controlled cloud, on-premises, or hybrid infrastructure and
+existing enterprise applications; and to be progressively reusable across
+business functions without sharing customer operational data.
+
+OrcaEIS's six interconnected strategic pillars are Enterprise Sovereignty,
+Enterprise Alignment, Enterprise Verifiability, Enterprise Accountability,
+Enterprise Continuity, and Generational AI. Continuous Enterprise Alignment
+is a foundational capability within this broader infrastructure vision, not
+the entirety of OrcaEIS.
+
+SITORA has a distinct role within that architecture: it makes evidence-backed
+intent-to-reality evaluation inspectable and reproducible. The public SITORA
+reference evaluator is not the full commercial OrcaEIS Core. Live integrations,
+customer-controlled deployments, authenticated evidence collection, Gated
+Trust, and governed autonomy are architectural and commercial development
+objectives subject to scoped implementation and validation.
 
 > **Open the alignment framework. Protect the enterprise control plane.**
 
@@ -19,6 +47,11 @@ Intent → Evidence → Deterministic Evaluation → Explainable Finding → Gov
 
 > AI can assist the alignment process. SITORA makes the alignment conclusion
 > inspectable.
+
+This is the conceptual control loop. The current open reference evaluator
+evaluates supplied evidence in a controlled environment; it does not authorize
+or execute consequential enterprise actions. A reported completion is not
+proof that the intended enterprise outcome was achieved.
 
 ## Status taxonomy
 
@@ -84,7 +117,7 @@ See [COMMERCIAL_BOUNDARY.md](COMMERCIAL_BOUNDARY.md). In short:
 
 - **Open:** schemas, taxonomy, reference evaluator, synthetic data, connector
   interface contracts, documentation, community extensions.
-- **Paid (OrcaEIS):** live enterprise connectors, credential handling,
+- **Paid / proprietary commercial scope (OrcaEIS; subject to scoped implementation and validation):** live enterprise connectors, credential handling,
   behind-login evidence collection, governance workflows, audit-evidence
   management, deployment orchestration, partner certification, and managed
   implementation.
